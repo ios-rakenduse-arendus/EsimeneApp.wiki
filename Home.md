@@ -2,7 +2,9 @@
 
 Koostas: **Marianne Kristiina Orusalu**, mkoinc@tlu.ee
 
-Lingid materjali:
+**Lingid materjali:**
+
+### 1. TUND:
 
 [1. iOS tutvustus](https://github.com/ios-rakenduse-arendus/2018/wiki/1.-iOS-tutvustus)
 
@@ -10,9 +12,13 @@ Lingid materjali:
 
 [3. Swift ja SpriteKit tutvustus](https://github.com/ios-rakenduse-arendus/2018/wiki/3.-Swift-ja-SpriteKit-tutvustus)
 
+### 2. TUND:
+
 [4. Rakenduse tutvustus](https://github.com/ios-rakenduse-arendus/2018/wiki/4.-Rakenduse-tutvustus)
 
 [4.1. Rakendus: Projekti algus & tausta loomine](https://github.com/ios-rakenduse-arendus/4.1.Rakendus-taust)
+
+### 3.TUND:
 
 [4.2. Rakendus: ]()
 
