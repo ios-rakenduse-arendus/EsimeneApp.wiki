@@ -1,4 +1,4 @@
-# Õppematerjal
+# Õppematerjalist
 
 Koostas: **Marianne Kristiina Orusalu**, mkoinc@tlu.ee
 
