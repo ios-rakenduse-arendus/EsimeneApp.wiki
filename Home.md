@@ -1,3 +1,5 @@
+# Õppematerjal
+
 Koostas: **Marianne Kristiina Orusalu**, mkoinc@tlu.ee
 
 Antud iOS rakenduse arenduse õppematrjal on loodud Tallinna Ülikooli Informaatika eriala seminaritöö ja bakalaureusetöö raames.
