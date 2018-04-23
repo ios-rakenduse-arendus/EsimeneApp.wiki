@@ -20,11 +20,15 @@ Koostas: **Marianne Kristiina Orusalu**, mkoinc@tlu.ee
 
 ### 3.TUND:
 
-[4.2. Rakendus: ]()
+[4.2. Rakendus: Elementide lisamine](https://github.com/ios-rakenduse-arendus/4.2.Rakendus-elemendid)
 
-[4.3. Rakendus: ]()
+### 4.TUND:
 
-[4.4. Rakendus: ]()
+[4.3. Rakendus: START]()
+
+### 5.TUND:
+
+[4.4. Rakendus: LÕPP]()
 
 
 
