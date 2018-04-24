@@ -1,8 +1,6 @@
 # Õppematerjalist
-
-Koostas: **Marianne Kristiina Orusalu**, mkoinc@tlu.ee
-
-**Lingid materjali:**
+Koostas: Marianne Kristiina Orusalu, mkoinc@tlu.ee
+## Lingid materjali:
 
 ### 1. TUND:
 
@@ -29,6 +27,7 @@ Koostas: **Marianne Kristiina Orusalu**, mkoinc@tlu.ee
 ### 5.TUND:
 
 [4.4. Rakendus: Viimistlemine](https://github.com/ios-rakenduse-arendus/4.4.Rakendus-viimistlemine)
+___
 
 
 
