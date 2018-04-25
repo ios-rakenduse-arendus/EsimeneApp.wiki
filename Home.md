@@ -4,7 +4,7 @@ Antud iOS rakenduse arenduse õppematerjal on loodud Tallinna Ülikooli informaa
 
 Koostas: Marianne Kristiina Orusalu, mkoinc@tlu.ee
 
-Terviklik äpp on kättesaadav [siit](https://github.com/ios-rakenduse-arendus/EsimeneApp) **EKSMATIproject** kaustast. Seda võib kasutada hilisemaks kontrolliks.
+Terviklik äpp on kättesaadav [EKSMATIproject](https://github.com/ios-rakenduse-arendus/EsimeneApp) kaustast. Seda võib kasutada hilisemaks kontrolliks.
 
 ## Lingid materjali:
 
