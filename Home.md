@@ -40,8 +40,6 @@ ___
 * Õppematerjal on ülesse ehitatud nii, et kui koheselt kirjalikus pildis koodi ei mõista siis on võimalik iga rea funktsionaalsuust kuulata ja vaadata õppmaterjali sisse lingitud videotest. 
 * Igas praktilises osas on vaja täita iseseisvalt mingi ülesanne ilma sealjuures oleva video õpetuseta, et lisada sellega rakendusele funktsionaalsusi ning kontrollida, kas eelnevalt kirjutatud koodi on mõistetud.
 
-**Koolitusvajadus:** Vähene või üldse puudulik eestikeelsete programmeerimisalaste õppematerjalide hulk iOS platvormile.
-
 **Õpieesmärgid:** Õppija omandab algteadmised Xcode integreeritud arenduskeskkonna käsitlemise ja Swift keele kohta ning algse oskuse mõista ning kasutada neid praktikas, mille lõpptulemusena valmib mängu äpp.
 
 **Õpiväljundid:**
@@ -53,10 +51,6 @@ ___
 
 **Tehnilise platvorm:** Töö toimub Mac arvutites Xcode programmis, kasutades Swift keelt ja SpriteKit'i.
 
-**Õppeplatvormid:** **Github** veebilehestik ning videoid edastatakse läbi **YouTube**'i
-
-
-### Õppematerjalile saab ligi GitHub keskkonnas.
 
 ![Eksmati](https://github.com/ios-rakenduse-arendus/4.1.Rakendus-taust/blob/master/Assets/AppIcon/iPhoneApp60pt%403x.png)
 
