@@ -1,6 +1,6 @@
 # Õppematerjalist
 
-Antud iOS rakenduse arenduse õppematerjal on loodud Tallinna Ülikooli informaatika eriala seminaritöö ja bakalaureusetöö raames.
+Antud iOS rakenduse arenduse õppematerjal on loodud Tallinna Ülikooli informaatika eriala seminaritöö ja bakalaureusetöö raames. Õppematerjal on ülesse ehitatud nii, et kui koheselt kirjalikus pildis koodi ei mõista siis on võimalik iga rea funktsionaalsust kuulata ja vaadata õppematerjali sisse lingitud videotest. Igas praktilises osas on vaja täita iseseisvalt mingi ülesanne ilma sealjuures oleva videoõpetuseta, et lisada sellega rakendusele funktsionaalsusi ning kontrollida, kas eelnevalt kirjutatud koodi on mõistetud.
 
 Koostas: Marianne Kristiina Orusalu, mkoinc@tlu.ee
 
@@ -36,9 +36,6 @@ Terviklik äpp on kättesaadav [EKSMATIproject](https://github.com/ios-rakenduse
 
 [4.5. Rakendus: Äpi paigaldus](https://github.com/ios-rakenduse-arendus/EsimeneApp/wiki/4.5.-Rakendus:-%C3%84pi-paigaldus)
 ___
-
-* Õppematerjal on ülesse ehitatud nii, et kui koheselt kirjalikus pildis koodi ei mõista siis on võimalik iga rea funktsionaalsuust kuulata ja vaadata õppmaterjali sisse lingitud videotest. 
-* Igas praktilises osas on vaja täita iseseisvalt mingi ülesanne ilma sealjuures oleva video õpetuseta, et lisada sellega rakendusele funktsionaalsusi ning kontrollida, kas eelnevalt kirjutatud koodi on mõistetud.
 
 **Õpieesmärgid:** Õppija omandab algteadmised Xcode integreeritud arenduskeskkonna käsitlemise ja Swift keele kohta ning algse oskuse mõista ning kasutada neid praktikas, mille lõpptulemusena valmib mängu äpp.
 
