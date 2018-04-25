@@ -1,6 +1,6 @@
 # Õppematerjalist
 
-Antud iOS rakenduse arenduse õppematerjal on loodud Tallinna Ülikooli Informaatika eriala seminaritöö ja bakalaureusetöö raames.
+Antud iOS rakenduse arenduse õppematerjal on loodud Tallinna Ülikooli informaatika eriala seminaritöö ja bakalaureusetöö raames.
 
 Koostas: Marianne Kristiina Orusalu, mkoinc@tlu.ee
 
