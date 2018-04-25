@@ -57,3 +57,6 @@ ___
 ### Õppematerjalile saab ligi GitHub keskkonnas.
 
 # Innukat õppimist!
+
+
+# Terviklik äpp on kättesaadav [siit](https://github.com/ios-rakenduse-arendus/EsimeneApp) EKSMATIproject kaustast. 
