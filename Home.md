@@ -8,29 +8,29 @@ Terviklik äpp on kättesaadav [EKSMATIproject](https://github.com/ios-rakenduse
 
 ## Sisukord
 
-### 1. Tund:
+### 1. tund:
 
 [1. iOS tutvustus](https://github.com/ios-rakenduse-arendus/2018/wiki/1.-iOS-tutvustus)
 
-[2. Xcode tutvustus & paigaldamine](https://github.com/ios-rakenduse-arendus/2018/wiki/2.-Xcode-tutvustus-&-paigaldamine)
+[2. Xcode tutvustus ja paigaldamine](https://github.com/ios-rakenduse-arendus/2018/wiki/2.-Xcode-tutvustus-ja-paigaldamine)
 
 [3. Swift ja SpriteKit tutvustus](https://github.com/ios-rakenduse-arendus/2018/wiki/3.-Swift-ja-SpriteKit-tutvustus)
 
-### 2. Tund:
+### 2. tund:
 
 [4. Rakenduse tutvustus](https://github.com/ios-rakenduse-arendus/2018/wiki/4.-Rakenduse-tutvustus)
 
-[4.1. Rakendus: Projekti algus & tausta loomine](https://github.com/ios-rakenduse-arendus/4.1.Rakendus-taust)
+[4.1. Rakendus: Projekti algus ja tausta loomine](https://github.com/ios-rakenduse-arendus/4.1.Rakendus-taust)
 
-### 3. Tund:
+### 3. tund:
 
 [4.2. Rakendus: Elementide lisamine](https://github.com/ios-rakenduse-arendus/4.2.Rakendus-elemendid)
 
-### 4. Tund:
+### 4. tund:
 
 [4.3. Rakendus: START e. liikumise lisamine](https://github.com/ios-rakenduse-arendus/4.3.Rakendus-start)
 
-### 5. Tund:
+### 5. tund:
 
 [4.4. Rakendus: Viimistlemine](https://github.com/ios-rakenduse-arendus/4.4.Rakendus-viimistlemine)
 
