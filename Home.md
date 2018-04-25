@@ -6,7 +6,7 @@ Koostas: Marianne Kristiina Orusalu, mkoinc@tlu.ee
 
 Terviklik äpp on kättesaadav [EKSMATIproject](https://github.com/ios-rakenduse-arendus/EsimeneApp) kaustast. Seda võib kasutada hilisemaks kontrolliks.
 
-## Sisukord:
+## Sisukord
 
 ### 1. TUND:
 
