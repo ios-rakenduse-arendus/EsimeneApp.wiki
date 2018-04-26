@@ -1,3 +1,12 @@
+### Materjal
+
+* Helid on võetud veebilehelt: https://freesound.org/
+
+* Äpis kasutusel olevad elementide pildid on tehtud antud õppematerjali autori enda poolt Adobe Illistrator'is.
+
+
+### Kirjandus
+
 (Heisler. Y, 2016) http://bgr.com/2016/07/20/ios-vs-android-developers-profits-app-store-google-play/
 
 (Petkov, 2018) https://medium.freecodecamp.org/best-programming-languages-to-learn-in-2018-ultimate-guide-bfc93e615b35
@@ -10,3 +19,6 @@ https://www.cleveroad.com/blog/swift-vs-objective-c--what-is-the-best-language-f
 https://www.tiobe.com/tiobe-index/ 
 
 https://swift.org/about/#swiftorg-and-open-source
+
+
+
