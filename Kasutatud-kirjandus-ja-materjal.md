@@ -7,9 +7,10 @@
 
 ### Kirjandus
 
-(Heisler. Y, 2016) http://bgr.com/2016/07/20/ios-vs-android-developers-profits-app-store-google-play/
+Heisler. Y. (2016, 20. juuli). iOS torches Android when it comes to developer profits. *BGR*. Loetud aadressil http://bgr.com/2016/07/20/ios-vs-android-developers-profits-app-store-google-play/
 
-(Petkov, 2018) https://medium.freecodecamp.org/best-programming-languages-to-learn-in-2018-ultimate-guide-bfc93e615b35
+Petkov, A. (2018, 16. jaanuar). Here are the best programming languages to learn in 2018.*Freecodecamp*. Loetud aadressil https://medium.freecodecamp.org/best-programming-languages-to-learn-in-2018-ultimate-guide-bfc93e615b35
+
 
 
 https://insights.stackoverflow.com/survey/2017#most-loved-dreaded-and-wanted
